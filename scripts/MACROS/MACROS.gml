@@ -3,8 +3,8 @@ function MACROS(){
 	#macro TILE_SIZE 16
 	#macro CARDINAL_DIR round(direction/90)
 	#macro ROOM_START rMenu
-
-	#macro RESOLUTION_W 320
-	#macro RESOLUTION_H 180
+    
+	#macro RESOLUTION_W 1280
+	#macro RESOLUTION_H 720
 	
 }
