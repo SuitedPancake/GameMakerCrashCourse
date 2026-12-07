@@ -3,6 +3,10 @@
     room_goto(rGame);
   global.inRun = true;
   if (global.inRun == false) {
-      oGameManager.alarm[0] = get_seconds(1);
+      
       global.inRun = true; 
     }
+
+if (global.inRun == true) {
+    oGameManager.alarm[1] = get_seconds(global.gameTime);
+}
