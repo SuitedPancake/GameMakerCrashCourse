@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"sand_01_tile_water_256_02",
   "bboxMode":0,
-  "bbox_bottom":255,
+  "bbox_bottom":127,
   "bbox_left":0,
-  "bbox_right":255,
+  "bbox_right":127,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":256,
+  "height":128,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"9ca22cb5-8c2d-40f0-9722-2d081554ea21","blendMode":0,"displayName":"default","isLocked":false,"name":"9ca22cb5-8c2d-40f0-9722-2d081554ea21","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":256,
+  "width":128,
 }

@@ -16,3 +16,29 @@ inputMagnitude = (keyRight - keyLeft != 0) || (keyDown - keyUp != 0);
 
 x += hSpeed;
 y += ySpeed;
+
+
+//Shoot Funcationality 
+if keyboard_check_pressed(vk_space) && (createBullet != 0) && (curWeapon == "Gun") {
+	var _bullet = instance_create_layer(x,y,"Instances",oBullet);	
+	createBullet -= 1;
+	alarm_set(1,120);
+}
+
+//Plant Bomb Functionality
+if keyboard_check_pressed(vk_space) && (createBomb != 0) && (curWeapon == "Bomb") {
+	var _bomb = instance_create_layer(x,y,"Instances",oBomb);
+	createBomb -= 1;
+	alarm_set(2,120);
+}
+
+// Switch Weapon Functionality
+if (keyboard_check_pressed(vk_up)) && (weaponIndex < array_length(inv) - 1) {
+    weaponIndex += 1;
+    curWeapon = inv[weaponIndex];
+}
+
+if (keyboard_check_pressed(vk_down)) && (weaponIndex > 0) {
+    weaponIndex -= 1;
+    curWeapon = inv[weaponIndex];
+}
