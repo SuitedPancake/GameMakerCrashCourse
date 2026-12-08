@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sPlayer",
-    "path":"sprites/sPlayer/sPlayer.yy",
+    "name":"spr_idleSprite",
+    "path":"sprites/spr_idleSprite/spr_idleSprite.yy",
   },
   "spriteMaskId":null,
   "visible":true,

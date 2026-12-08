@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"snow_01_tile_road_01_256_11",
   "bboxMode":0,
-  "bbox_bottom":255,
+  "bbox_bottom":127,
   "bbox_left":0,
-  "bbox_right":255,
+  "bbox_right":127,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":256,
+  "height":128,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"1e529e82-9728-4d27-b7e0-f2eeb48012cd","blendMode":0,"displayName":"default","isLocked":false,"name":"1e529e82-9728-4d27-b7e0-f2eeb48012cd","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":256,
+  "width":128,
 }

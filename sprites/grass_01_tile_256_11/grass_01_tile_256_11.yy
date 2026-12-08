@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"grass_01_tile_256_11",
   "bboxMode":0,
-  "bbox_bottom":255,
+  "bbox_bottom":1285,
   "bbox_left":0,
-  "bbox_right":255,
+  "bbox_right":1285,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":256,
+  "height":1286,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"3c31adae-319d-4fb8-b582-b5aab088dc60","blendMode":0,"displayName":"default","isLocked":false,"name":"3c31adae-319d-4fb8-b582-b5aab088dc60","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":256,
+  "width":1286,
 }

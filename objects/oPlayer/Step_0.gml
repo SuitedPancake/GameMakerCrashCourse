@@ -25,11 +25,18 @@ if keyboard_check_pressed(vk_space) && (createBullet != 0) && (curWeapon == "Gun
 	alarm_set(1,120);
 }
 
+if (createBullet < 3 && alarm[1] == -1) { // in Step Event, code runs every frame... so need to run this alarm active check
+    alarm_set(1, 120);
+}
 //Plant Bomb Functionality
 if keyboard_check_pressed(vk_space) && (createBomb != 0) && (curWeapon == "Bomb") {
 	var _bomb = instance_create_layer(x,y,"Instances",oBomb);
 	createBomb -= 1;
 	alarm_set(2,120);
+}
+
+if (createBomb < 3 && alarm[2] == -1) {
+	alarm_set(2,120);	
 }
 
 // Switch Weapon Functionality
