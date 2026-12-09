@@ -16,3 +16,10 @@ if (_deityCount > 0) {
 if (_allTrue) {
     room_goto(rGameWon);
 }
+
+//Player dead
+if (instance_exists(oPlayer)) {
+	if (oPlayer.hp <= 0) {
+		room_goto(rGameOver);	
+	}
+}
