@@ -10,9 +10,9 @@ inputDirection = point_direction(0,0,keyRight-keyLeft,keyDown-keyUp);
 
 inputMagnitude = (keyRight - keyLeft != 0) || (keyDown - keyUp != 0);
 
-	//Movement
-	hSpeed = lengthdir_x(inputMagnitude * speedWalk, inputDirection);
-	ySpeed = lengthdir_y(inputMagnitude * speedWalk, inputDirection);
+//Movement
+hSpeed = lengthdir_x(inputMagnitude * speedWalk, inputDirection);
+ySpeed = lengthdir_y(inputMagnitude * speedWalk, inputDirection);
 
 x += hSpeed;
 y += ySpeed;
