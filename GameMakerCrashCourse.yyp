@@ -447,7 +447,7 @@
     {"id":{"name":"ts_dungeon","path":"sprites/ts_dungeon/ts_dungeon.yy",},},
     {"id":{"name":"ts_towns_old","path":"sprites/ts_towns_old/ts_towns_old.yy",},},
     {"id":{"name":"ts_towns","path":"sprites/ts_towns/ts_towns.yy",},},
-    {"id":{"name":"t","path":"tilesets/t/t.yy",},},
+    {"id":{"name":"tTopDown","path":"tilesets/tTopDown/tTopDown.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

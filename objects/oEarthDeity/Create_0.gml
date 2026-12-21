@@ -1,4 +1,4 @@
 deityID = "Earth Deity";
-price = 800;
+price = 200;
 show_text = false;
 paidOff = false;
