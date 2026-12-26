@@ -11,4 +11,7 @@ if (currentl_talking == true) {
 	
 	var text_x = x1 + 32;
 	var text_y = x2 + 32;
+	
+	draw_set_colour(c_black);
+	draw_text(text_x,text_y,currentl_text);
 }
