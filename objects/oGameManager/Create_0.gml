@@ -1,4 +1,7 @@
 // initialise vars
+global.__player_state_factory = new PlayerStateFactory();
+#macro PlayerState global.__player_state_factory
+
 global.gamePaused = false;
 global.inRun = false;
 global.playerLevel = 0;

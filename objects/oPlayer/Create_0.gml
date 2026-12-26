@@ -12,3 +12,16 @@ createBomb = 2;
 inv = ["Gun", "Bomb"];
 curWeapon = inv[0];
 weaponIndex = 0;
+
+//state machine
+enum PlayerStateId {
+	Idle,
+	HoldItem,
+	Jump,
+	Roll,
+	Dash
+}
+
+state = PlayerState.Idle; // this will be compiled as state = 0
+//var tag = state.tag;
+//Attack(weaponToHold)
