@@ -68,6 +68,8 @@
     {"id":{"name":"oFireDeity","path":"objects/oFireDeity/oFireDeity.yy",},},
     {"id":{"name":"oGameManager","path":"objects/oGameManager/oGameManager.yy",},},
     {"id":{"name":"oGUIManager","path":"objects/oGUIManager/oGUIManager.yy",},},
+    {"id":{"name":"oGun","path":"objects/oGun/oGun.yy",},},
+    {"id":{"name":"oNPC","path":"objects/oNPC/oNPC.yy",},},
     {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},
     {"id":{"name":"oQuit","path":"objects/oQuit/oQuit.yy",},},
     {"id":{"name":"oShop","path":"objects/oShop/oShop.yy",},},

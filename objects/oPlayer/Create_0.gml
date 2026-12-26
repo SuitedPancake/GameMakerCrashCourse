@@ -25,3 +25,7 @@ enum PlayerStateId {
 state = PlayerState.Idle; // this will be compiled as state = 0
 //var tag = state.tag;
 //Attack(weaponToHold)
+
+
+current_text = "";
+currently_talking = false;
