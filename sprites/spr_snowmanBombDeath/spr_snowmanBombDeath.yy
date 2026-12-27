@@ -38,7 +38,7 @@
   "origin":0,
   "parent":{
     "name":"Enemies",
-    "path":"folders/ImportedSprites/placeholderSprites/Enemies.yy",
+    "path":"folders/ImportedSprites {old build}/placeholderSprites/Enemies.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

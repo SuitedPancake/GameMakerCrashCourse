@@ -8,8 +8,8 @@
   "name":"oEarthDeity",
   "overriddenProperties":[],
   "parent":{
-    "name":"GameMakerCrashCourse",
-    "path":"GameMakerCrashCourse.yyp",
+    "name":"Deities",
+    "path":"folders/Enemies/Deities.yy",
   },
   "parentObjectId":{
     "name":"oDeity",

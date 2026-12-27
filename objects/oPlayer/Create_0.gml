@@ -27,5 +27,6 @@ state = PlayerState.Idle; // this will be compiled as state = 0
 //Attack(weaponToHold)
 
 
-current_text = "";
+current_text = "teset";
+current_text_index = 0;
 currently_talking = false;

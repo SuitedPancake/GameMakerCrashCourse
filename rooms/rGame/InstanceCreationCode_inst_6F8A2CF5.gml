@@ -1,0 +1,1 @@
+text = "Go, save the world!";

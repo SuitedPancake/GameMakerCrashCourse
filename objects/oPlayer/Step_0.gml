@@ -94,9 +94,20 @@ if (createBomb < 3 && alarm[2] == -1) {
 
 //Dialogue 
 if (keyboard_check_pressed(vk_space)) {
-	var who_is_here = instance_place(x, y, oNPC);	
-	if (who_is_here != noone) {
-		currentl_text = who_is_here.text;
-		currently_talking = true;
+	if (currently_talking == false) {
+		var who_is_here = instance_place(x, y, oDeity);	
+		var who_is_hereNPC = instance_place(x, y, oNPC)
+		//instance_place(x, y, oNPC) or
+		if (who_is_here != noone) {
+			current_text = who_is_here.text;
+			currently_talking = true;
+			current_text_index = 0; 
+		} else if (who_is_hereNPC != noone) {
+			current_text = who_is_hereNPC.text;
+			currently_talking = true;
+			current_text_index = 0; 
+		}
+	} else {
+		currently_talking = false;	
 	}
 }

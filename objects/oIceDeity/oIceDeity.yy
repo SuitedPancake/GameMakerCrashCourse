@@ -1,15 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"oWaterDeity",
+  "%Name":"oIceDeity",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"oWaterDeity",
+  "name":"oIceDeity",
   "overriddenProperties":[],
   "parent":{
-    "name":"GameMakerCrashCourse",
-    "path":"GameMakerCrashCourse.yyp",
+    "name":"Ice Deit",
+    "path":"folders/Enemies/Deities/Ice Deit.yy",
   },
   "parentObjectId":{
     "name":"oDeity",
@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"TopDownLineTile16_128_",
-    "path":"sprites/TopDownLineTile16_128_/TopDownLineTile16_128_.yy",
+    "name":"iceDeity",
+    "path":"sprites/iceDeity/iceDeity.yy",
   },
   "spriteMaskId":null,
   "visible":true,

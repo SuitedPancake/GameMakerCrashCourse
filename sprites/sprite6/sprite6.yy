@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"placeholderSprites",
-    "path":"folders/ImportedSprites/placeholderSprites.yy",
+    "path":"folders/ImportedSprites {old build}/placeholderSprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

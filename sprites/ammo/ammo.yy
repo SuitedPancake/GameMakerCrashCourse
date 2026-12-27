@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"machineGun",
-    "path":"folders/ImportedSprites/placeholderSprites/machineGun.yy",
+    "path":"folders/ImportedSprites {old build}/placeholderSprites/machineGun.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"ImportedSprites",
-    "path":"folders/ImportedSprites.yy",
+    "name":"ImportedSprites {old build}",
+    "path":"folders/ImportedSprites {old build}.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

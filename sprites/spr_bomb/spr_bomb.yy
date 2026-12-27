@@ -35,7 +35,7 @@
   "origin":4,
   "parent":{
     "name":"bomb",
-    "path":"folders/ImportedSprites/placeholderSprites/bomb.yy",
+    "path":"folders/ImportedSprites {old build}/placeholderSprites/bomb.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -134,7 +134,7 @@
   "origin":0,
   "parent":{
     "name":"player",
-    "path":"folders/ImportedSprites/placeholderSprites/player.yy",
+    "path":"folders/ImportedSprites {old build}/placeholderSprites/player.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
